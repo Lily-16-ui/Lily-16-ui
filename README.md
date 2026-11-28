@@ -26,7 +26,12 @@
 
 <!-- AI Tools -->
 <p align="center">
-<img src="https://cdn.simpleicons.org/openai/FFFFFF" height="34" alt="OpenAI / ChatGPT" />
+<a href="https://openai.com" target="_blank">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/openai.svg"
+       height="34"
+       alt="OpenAI / ChatGPT"
+       style="filter: brightness(0) invert(1); display:inline-block; vertical-align:middle;" />
+</a>
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/claude/default.svg" height="34" alt="Claude" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/gemini/default.svg" height="34" alt="Google Gemini" />
